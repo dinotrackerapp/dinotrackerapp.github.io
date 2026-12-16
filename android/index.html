@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dino Tracker for Android (test version)</title>
+<meta name="description" content="Try the Android test version of Dino Tracker, the step and food tracker with a dino buddy.">
+<meta property="og:title" content="Dino Tracker for Android (test version)">
+<meta property="og:description" content="Track your food and steps with a dino buddy.">
+<meta property="og:image" content="https://dinotrackerapp.github.io/icon.png">
+<link rel="icon" href="/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;800;900&display=swap" rel="stylesheet">
+<style>
+  :root { --navy: #13235E; --ink: #56648A; --blue: #1E88F2; --deep: #1466D6; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; min-height: 100%; }
+  body {
+    font-family: Nunito, -apple-system, system-ui, sans-serif; color: var(--navy);
+    background: #0D1628 url(/night-lake.jpg) center / cover no-repeat fixed;
+    min-height: 100vh; display: flex; align-items: center; justify-content: center;
+    padding: max(24px, env(safe-area-inset-top)) 16px max(24px, env(safe-area-inset-bottom));
+  }
+  .card {
+    width: 100%; max-width: 380px; text-align: center;
+    background: rgba(255, 255, 255, 0.9); border-radius: 28px; padding: 28px 22px 24px;
+    box-shadow: 0 18px 50px rgba(5, 12, 35, 0.45);
+  }
+  .icon { width: 96px; height: 96px; border-radius: 22px; box-shadow: 0 6px 16px rgba(19, 35, 94, 0.25); }
+  h1 { font-weight: 900; font-size: 26px; margin: 16px 0 6px; line-height: 1.2; }
+  p { font-weight: 600; font-size: 16px; line-height: 1.45; color: var(--ink); margin: 0 0 18px; }
+  .btn {
+    display: block; text-decoration: none; font-weight: 900; font-size: 18px; border-radius: 999px; padding: 15px 18px; margin-top: 14px;
+  }
+  .primary { color: #fff; background: linear-gradient(135deg, #3BA2FA, var(--deep)); box-shadow: 0 6px 16px rgba(20, 102, 214, 0.35); }
+  .small { font-size: 13px; margin: 16px 0 0; }
+  ol { text-align: left; font-weight: 600; font-size: 15.5px; line-height: 1.45; color: var(--ink); margin: 20px 0 0; padding-left: 22px; }
+  li { margin-bottom: 8px; }
+  a.link { color: var(--deep); font-weight: 800; }
+</style>
+</head>
+<body>
+  <!-- This address never changes: the app's "update" pop-up on Android and the Garmin store page both open it. A new Android
+       build = a new release with a file of the same name (DinoTracker.apk) in this site's GitHub repo; nothing here changes. -->
+  <main class="card">
+    <img class="icon" src="/icon.png" alt="Dino Tracker">
+    <h1>Dino Tracker for Android</h1>
+    <p>Test version. Always the newest one.</p>
+    <a class="btn primary" href="https://github.com/dinotrackerapp/dinotrackerapp.github.io/releases/latest/download/DinoTracker.apk">Download</a>
+    <p class="small">About 500 MB, so Wi-Fi is best. For Android 8 or newer.</p>
+    <ol>
+      <li>Open this page on your Android phone and tap Download.</li>
+      <li>When it’s done, open the file and tap Install. If your phone asks, allow installs from your browser.</li>
+      <li>Already have Dino Tracker? It updates right over it. Your account and your dino stay.</li>
+    </ol>
+    <p class="small">iPhone? <a class="link" href="https://testflight.apple.com/join/qHkDC7Av">Test it with TestFlight</a> · <a class="link" href="/privacy">Privacy</a></p>
+  </main>
+</body>
+</html>
