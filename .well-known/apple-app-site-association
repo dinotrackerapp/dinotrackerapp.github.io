@@ -6,5 +6,8 @@
         "components": [{ "/": "/join*", "comment": "invite links: open Dino Tracker with the code filled in" }]
       }
     ]
+  },
+  "webcredentials": {
+    "apps": ["QBSL5YXAH5.com.leidyramirez.dinofit", "QBSL5YXAH5.com.leidyramirez.dinofit.devapp"]
   }
 }
